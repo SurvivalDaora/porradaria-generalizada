@@ -1,0 +1,17 @@
+{
+  "name": "mc-vanilla",
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "25",
+      "jdkDistro": "tem",
+      "installMaven": "false",
+      "installGradle": "false"
+    }
+  },
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb"
+  },
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends screen unzip curl jq && sudo rm -rf /var/lib/apt/lists/*"
+}
